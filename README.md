@@ -1,4 +1,4 @@
-# dsh-go-pet-sanrio-Cinnamoroll
-the pet about sanio Cinnamoroll
+# dsh-go-pet-Sanrio-Cinnamoroll
+the pet about Sanio Cinnamoroll
 
 ![idle](idle.gif)
